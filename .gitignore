@@ -1,5 +1,5 @@
 # *.ipynb
-*.csv
+merged_df_filtered_131.csv
 *.pkl
 *.joblib
 sample_preprocessed/*

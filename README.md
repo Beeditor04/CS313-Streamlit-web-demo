@@ -11,7 +11,14 @@ streamlit run main.py
 
 ---
 
-other labels that got merged: 
+a. mapping (raw -> preprocessed):
+```markdown
+1. Molecular Formula: `elem_C`, `total_atoms`, `elem_H`, `elem_O`
+2. Household & Commercial/Institutional Products: `Product_Usage_Count_missing`, `Product_Usage_Count`
+*Direct (15): `Heavy Atom Count`, `Molecular Weight`, `Complexity`, `Mixtures, Components, and Neutralized Forms Count`, `Melting Point`, `Hydrogen Bond Acceptor Count`, `Same Count`, `All Count`, `Hydrogen Bond Donor Count`, `Mixture Count`, `Exact Mass`, `Rotatable Bond Count`, `Topological Polar Surface Area`, `Same Parent, Connectivity Count`
+```
+
+b. other labels that got merged: 
 ```python
 'Structural/Binder_y': ['binder_y', 'aggregate_y','filler_y','tile body_y', 'binding_y', 'adhesive_y', 'curing agent_y','plasticizer_y', 'flame retardant_y', 'raw materials_y','specialty occupational products_y', 'resin_y', 'hardener_y'],
 'Therapeutic/Pharmaceutical_y': ['analgesic_y', 'narcotic analgesics_y', 'anabolic steroids_y','synthetic cannabinoids_y', 'tranquilizers and depressants_y','phenylethylamines_y', 'keratolytic_y', 'antidandruff_y',

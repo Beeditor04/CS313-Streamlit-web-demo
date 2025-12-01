@@ -1,4 +1,7 @@
-*.json
-*.ipynb
+# *.ipynb
 *.csv
 *.pkl
+*.joblib
+sample_preprocessed/*
+opencode.json
+main_preprocessed.py
